@@ -1,18 +1,21 @@
-# Adefioye Michael — Personal Portfolio
+# Michael Portfolio — Live website wording + security headers
 
-My personal portfolio website. I build websites that help businesses get enquiries — for housing companies, fashion and tailoring brands, and growing businesses.
+Upload **index.html** and **vercel.json** together to the `michael-portfolio`
+GitHub repository (Add file → Upload files), then click the green
+**Commit changes** once. Vercel redeploys automatically.
 
-- Live work: The Lamp Housing Company — https://lamp-housing.vercel.app
-- WhatsApp: 0708 603 2859
-- Email: michaeladefioye97@gmail.com
+What changed:
+- Thread & Throne now reads **Live website** (was "Concept project"), with
+  the store/checkout/fittings/admin-dashboard description and a
+  "Visit the live website" link. Nothing else on the page changed.
+- `vercel.json` adds security headers on every route:
+  Content-Security-Policy, X-Frame-Options: DENY,
+  X-Content-Type-Options: nosniff,
+  Referrer-Policy: strict-origin-when-cross-origin, and
+  Permissions-Policy denying camera/microphone/geolocation.
+  The CSP allows exactly what this single-file page uses: its inline
+  script/styles, Google Fonts, and the embedded portrait image.
 
-## How to put it online (GitHub + Vercel)
-
-1. On GitHub, create a new repository named `michael-portfolio`.
-2. Open the repository, click **Add file → Upload files**.
-3. Drag in `index.html` and `README.md` from this folder.
-4. Click the green **Commit changes** button.
-5. On Vercel, click **Add New → Project**, import the `michael-portfolio` repository, and click **Deploy**. No settings to change and no secret keys needed — it is one page.
-6. Vercel gives you your link, like `michael-portfolio.vercel.app`. Open it on your phone and check the menu, the Fashion filter, and the WhatsApp button.
-
-To update the site later, upload a new `index.html` to the same repository and commit — Vercel redeploys automatically.
+After upload, confirm at https://michael-portfolio-nine-phi.vercel.app
+that Thread & Throne shows "Live website" and the page, portrait and
+WhatsApp/email links still work.
